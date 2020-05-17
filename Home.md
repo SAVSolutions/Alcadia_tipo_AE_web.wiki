@@ -1,0 +1,7 @@
+Bienvenidos a Alcadia Tipo AE Web wiki!
+
+Iniciamos con esto un proceso que permita que las Alcaldías de Colombia puedan adoptar de forma libre el uso de los modelos de Arquitectura Empresarial orientadas por el marco de trabajo TOGAF para su mejoramiento continuo, es por eso que hemos creado este repositorio para que las personas interesadas adquirir el paquete base de bloques de construcción y vistas arquitectónicas, puedan empezar desde una linea base general a organizar sus Alcaldías, ahorrando recursos ( tiempo, dinero, ... ), ya con esta base se podrán adelantar procesos de asesoría y consultoría para mejorar el sistema interno y empezar a realizar de forma ordenada , estructura y sistemática proyectos que generen valor publico a su ciudad y así de forma escalonada al departamento , al región, al país , al continente y finalmente a todas la comunidades a nivel mundial.
+
+Este es un modelo que esperamos sea adoptado por muchas Alcaldías de manera que de forma organizada los equipos del gobierno y empresas privada, avancen en proyectos que generen valor publico real para todos los ciudadanos, además, como parte del compromisos social, cada Alcaldía podrá publicar un repositorio similar para que los funcionarios de la Alcaldía y los ciudadanos mundiales puedan saber con que se cuenta para avanzar como comunidad y puedan aportar al mejoramiento del modelo.
+
+Nuevamente mil gracias por visitar nuestro repositorio y esperamos que entre todos podamos hacer ciudades mas desarrolladas e inteligentes
